@@ -1,3 +1,5 @@
+(human-readable link here: https://collective.flashbots.net/t/towards-stronger-location-proofs/5323)
+
 ## **Introduction**
 
 Hi everyone — I’m John, founder at Astral / Sophia Systems and Research Affiliate at UMD — I just shared an intro [here](https://collective.flashbots.net/t/introductions/155/121). 
